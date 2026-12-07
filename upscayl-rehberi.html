@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kendi Bilgisayarında Ücretsiz Yapay Zekâ ile Fotoğraf Netleştirme: Upscayl Kurulum Rehberi | seckinduz</title>
+<meta name="description" content="Upscayl ile eski ve bulanık fotoğraflarını kendi bilgisayarında ücretsiz netleştir: Windows, macOS ve Linux için adım adım Türkçe kurulum rehberi. Masaüstü sürümü ücretsiz ve açık kaynak, işlem yerelde yapılır.">
+<link rel="canonical" href="https://seckinduz.com/upscayl-rehberi.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kendi Bilgisayarında Ücretsiz Yapay Zekâ ile Fotoğraf Netleştirme: Upscayl Kurulum Rehberi">
+<meta property="og:description" content="Upscayl ile bulanık fotoğrafını kendi bilgisayarında 4x netleştir: adım adım Türkçe kurulum rehberi. Masaüstü sürümü ücretsiz.">
+<meta property="og:url" content="https://seckinduz.com/upscayl-rehberi.html">
+<meta property="og:image" content="https://seckinduz.com/img/logo.png">
+<meta name="theme-color" content="#05080F">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="./v2/img/logo-96.png"><link rel="apple-touch-icon" href="./v2/img/icon-192.png">
+<link rel="stylesheet" href="./v2/css/style.css?v=27">
+<style>
+.guide{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.ghero{padding:54px 20px 30px;text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(0,240,255,.12),transparent 60%)}
+.ghero h1{margin:16px auto 12px;max-width:22ch;font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.1;color:#fff;text-shadow:0 0 30px rgba(0,240,255,.25)}
+.ghero p{max-width:62ch;margin:0 auto 22px;color:var(--mut);font-size:1.05rem}
+.guide h2{margin:44px 0 12px;color:#fff;font-size:1.55rem;border-bottom:1px solid var(--line);padding-bottom:8px}
+.guide h3{margin:26px 0 8px;color:var(--cy);font-size:1.05rem}
+.guide p,.guide li{color:var(--tx)}
+.guide ol,.guide ul{padding-left:1.3rem}
+.guide li{margin:6px 0}
+.trust{border:1px solid rgba(255,158,0,.45);background:rgba(255,158,0,.06);border-radius:var(--r);padding:6px 22px 18px;margin-top:10px}
+.trust h2{border:0;margin-top:16px;color:var(--am);font-size:1.25rem}
+.note{border-left:3px solid var(--cy);padding:8px 14px;background:rgba(0,240,255,.05);border-radius:0 10px 10px 0}
+.guide table{width:100%;border-collapse:collapse;font-size:.9rem;margin:14px 0}
+.guide th,.guide td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+.guide th{background:rgba(0,240,255,.08);color:var(--cy)}
+.tblw{overflow-x:auto}
+pre{position:relative;background:#050b14;border:1px solid var(--line);border-radius:12px;padding:16px 14px;overflow-x:auto;margin:10px 0}
+pre code{font-family:var(--fm);font-size:.84rem;color:#d6f7ff;white-space:pre}
+code{font-family:var(--fm);font-size:.88em;background:rgba(0,240,255,.08);padding:1px 6px;border-radius:6px}
+pre code{background:none;padding:0}
+.cp{position:absolute;top:8px;right:8px;font:600 .72rem var(--ff);padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(0,240,255,.08);color:var(--cy);cursor:pointer}
+.cp:hover{border-color:var(--cy)}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;background:rgba(255,255,255,.02)}
+summary{cursor:pointer;font-weight:600;color:#fff}
+.dl{display:flex;gap:16px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;margin:0 0 8px;background:linear-gradient(135deg,rgba(0,240,255,.08),rgba(255,158,0,.05))}
+.dl div{flex:1;min-width:220px}.dl b{color:#fff}
+.kw{display:inline-block;font:700 1rem var(--fm);color:#1a1033;background:#FFD60A;border-radius:8px;padding:2px 10px;margin:0 2px}
+@media(max-width:720px){.mainnav{display:none}.mainnav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#05080F;padding:10px 16px;border-bottom:1px solid var(--line)}.burger{display:flex}.guide table{font-size:.8rem}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Kendi Bilgisayarında Ücretsiz Yapay Zekâ ile Fotoğraf Netleştirme: Upscayl Kurulum Rehberi","inLanguage":"tr","url":"https://seckinduz.com/upscayl-rehberi.html","dateModified":"2026-12-07","author":{"@type":"Person","name":"seckinduz"}}</script>
+</head>
+<body>
+<header class="site" id="top"><div class="site-in">
+ <a class="logo" href="./" aria-label="seckinduz"><img src="./v2/img/logo-96.png" alt="" width="34" height="34"><span>seckin<b>duz</b></span></a>
+ <nav class="mainnav" id="mainnav" aria-label="Main"><a href="./#map">Harita</a><a href="./#articles">Magazine</a><a href="./#stories">Stories</a><a href="./#quiz-sec">Quiz</a><a href="./#ebook">E-Book</a><a href="./bulut-rehberi.html">E · Bulut Rehberi</a><a href="./ollama-rehberi.html">E · Ollama Rehberi</a><a href="./upscayl-rehberi.html" aria-current="page">E · Upscayl Rehberi</a></nav>
+ <div class="site-r"><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</div></header>
+<main>
+<section class="ghero" id="upscayl">
+ <span class="pill"><i></i><span class="mono">E · LOCAL PHOTO AI GUIDE</span></span>
+ <h1>Kendi Bilgisayarında Ücretsiz Yapay Zekâ ile Fotoğraf Netleştirme: Upscayl Kurulum Rehberi</h1>
+ <p>Windows, macOS ve Linux için adım adım kurulum ve kullanım. Masaüstü sürümü ücretsiz ve açık kaynaktır, işlem kendi bilgisayarında yapılır. Hazırlanma: 7 Aralık 2026.</p>
+</section>
+<article class="guide" id="netlestir">
+ <div class="dl"><div><b>Videodan geldiysen</b><br><span class="small">Instagram Reels yorumuna <span class="kw">NET</span> ya da <span class="kw">UPSCAYL</span> yazınca bu sayfanın linki DM'ine gelir. YouTube'da link açıklamada ve sabit yorumdadır.</span></div></div>
+
+<div class="trust">
+<h2>Önce dürüst olalım: "ücretsiz" ne demek, sınırı ne?</h2>
+<p><b>Upscayl</b>, düşük çözünürlüklü fotoğrafları yapay zekâyla büyütüp netleştiren bir masaüstü programıdır. Ne ücretsiz: <b>masaüstü sürümü</b> için lisans ücreti ve abonelik yok, kaynak kodu açık. Ne ücretsiz değil: senin bilgisayarın, elektriği ve zamanın. Aynı ekibin <b>Upscayl Cloud</b> adlı bulut hizmeti ise ayrı bir üründür; bu rehber onu anlatmaz, koşulları ve fiyatı kendi sayfasındadır.</p>
+<div class="tblw"><table>
+<thead><tr><th>Konu</th><th>Gerçek durum</th></tr></thead>
+<tbody>
+<tr><td><b>Lisans</b></td><td>Program kodu <b>AGPL-3.0</b> lisanslıdır (GitHub deposundaki LICENSE dosyasında yazar). Kullanmak ücretsizdir. Her modelin ve her görselin hakları ayrıdır; ticari işte kullanmadan önce modelin lisansına ve fotoğrafın sahibine bak.</td></tr>
+<tr><td><b>Çalışma yeri</b></td><td>İşlem bilgisayarında yapılır, fotoğrafların buluta gönderilmez. Programı ve güncellemeleri indirmek için internet gerekir; bir kez kurduktan sonra fotoğraf netleştirmek için gerekmez.</td></tr>
+<tr><td><b>Donanım</b></td><td>Resmi README'ye göre <b>Vulkan uyumlu bir ekran kartı</b> gerekir. Birçok bütünleşik ekran kartı (iGPU) çalışmaz, denemekten zarar gelmez. Yalnız işlemciyle (CPU) kullanma yolu için Upscayl belgelerindeki ilgili sayfaya bak.</td></tr>
+<tr><td><b>Sonuç</b></td><td>Yapay zekâ eksik ayrıntıları <b>tahmin eder</b>. Sonuç orijinalin birebir aynısı değildir; yüzler, yazılar ve ince desenler yanlış tahmin edilebilir. Önemli fotoğrafların orijinalini sakla.</td></tr>
+<tr><td><b>Kapsam</b></td><td>Upscayl fotoğraf içindir. Videoyu netleştirmek için kareleri tek tek işlemen gerekir, tek tıkla video yoktur.</td></tr>
+<tr><td><b>Ölçek</b></td><td>Varsayılan modellerin tamamı yalnızca x4 destekler; diğer ölçekler (x2, x3) sonucu küçülterek elde edilir.</td></tr>
+</tbody></table></div>
+<p class="note"><b>Not:</b> Sürüm numarası, model adları ve arayüz zamanla değişebilir. Takıldığında resmi kaynaklara bak: <a href="https://upscayl.org" rel="noopener">upscayl.org</a> ve <a href="https://github.com/upscayl/upscayl" rel="noopener">github.com/upscayl/upscayl</a>.</p>
+</div>
+
+<h2>1 · Bilgisayarın uygun mu?</h2>
+<ul>
+<li><b>Windows:</b> Windows 10 ve sonrası.</li>
+<li><b>macOS:</b> macOS 12 ve sonrası.</li>
+<li><b>Linux:</b> AppImage, DEB, RPM, ZIP, Flatpak ve Snap seçenekleri var.</li>
+<li><b>Ekran kartı:</b> Vulkan destekli. Uyumluluğu <a href="https://github.com/upscayl/upscayl/wiki/Compatibility-List" rel="noopener">Compatibility List</a> sayfasından kontrol edebilirsin.</li>
+</ul>
+<p class="small">Büyük fotoğraflarda işlem uzun sürebilir ve ekran kartı belleğini doldurabilir. İlk denemeyi küçük bir fotoğrafla yap.</p>
+
+<h2>2 · Upscayl'ı kur</h2>
+<p>Her sistemde ilk adres aynı: <a href="https://upscayl.org" rel="noopener">upscayl.org</a> (indirme bölümü) ya da <a href="https://github.com/upscayl/upscayl/releases/latest" rel="noopener">GitHub sürümler sayfası</a>. Programı yalnızca bu resmi kaynaklardan indir.</p>
+<h3>Windows</h3>
+<ol>
+<li>Resmi sayfadan <code>upscayl-x.x.x-win.exe</code> dosyasını indir (x.x.x, güncel sürüm numarasıdır).</li>
+<li>Dosyaya çift tıklayıp çalıştır.</li>
+<li>SmartScreen uyarısı çıkarsa "Daha fazla bilgi" ya da "More info" seçeneğine, sonra "Yine de çalıştır" seçeneğine bas. Dosyayı yalnız resmi sayfadan indirdiğinden emin ol.</li>
+<li>Kurulum adımlarını izle ve programı aç.</li>
+</ol>
+<h3>macOS</h3>
+<ol>
+<li>Resmi sayfadan <code>upscayl-x.x.x-mac.dmg</code> dosyasını indir.</li>
+<li>DMG dosyasını açıp Upscayl simgesini Applications klasörüne sürükle.</li>
+<li>Finder'da Applications içinde Upscayl'a sağ tıkla, "Open" seç; çıkan pencerede yine "Open" de.</li>
+</ol>
+<p>Homebrew kullanıyorsan terminalde:</p>
+<pre><code>brew install --cask upscayl</code></pre>
+<h3>Linux</h3>
+<p>Dağıtımının yazılım mağazasında Upscayl bulunabilir. Komutla kurmak istersen:</p>
+<pre><code># Flatpak
+flatpak install flathub org.upscayl.Upscayl
+
+# Snap
+sudo snap install upscayl</code></pre>
+<p>Taşınabilir (AppImage) yöntem:</p>
+<ol>
+<li>Resmi sayfadan <code>upscayl-x.x.x-linux.AppImage</code> dosyasını indir.</li>
+<li>Dosyaya sağ tıkla, Özellikler (Permissions) sekmesinden "çalıştırılabilir" kutusunu işaretle ve çift tıkla. Terminalden yapmak istersen:</li>
+</ol>
+<pre><code>chmod +x upscayl-*-linux.AppImage
+./upscayl-*-linux.AppImage</code></pre>
+<p class="small">Paket adları ve mağaza sayfaları değişebilir. Güncel liste: <a href="https://github.com/upscayl/upscayl#-linux" rel="noopener">GitHub README, Linux bölümü</a>.</p>
+
+<h2>3 · Fotoğrafı netleştir (4x)</h2>
+<ol>
+<li>Upscayl'ı aç.</li>
+<li><b>Bulanık ya da eski fotoğrafı seç:</b> "Select Image" ile dosyayı seç ya da pencereye sürükle.</li>
+<li><b>Modeli seç:</b> modeller Real-ESRGAN tabanlıdır; listeden fotoğrafına uygun olanı seç (örneğin genel fotoğraf için standart model, daha keskin sonuç için Ultrasharp). Model adları sürüme göre değişebilir; emin değilsen varsayılanla başla.</li>
+<li><b>Ölçeği seç:</b> varsayılan modellerde 4x.</li>
+<li><b>Çıktı klasörünü seç</b> (orijinal dosyanın üstüne yazılmaz, yeni dosya oluşur).</li>
+<li><b>"Upscayl" düğmesine bas</b> ve işlemin bitmesini bekle. Önce/sonra karşılaştırmasını ekranda göreceksin.</li>
+</ol>
+<div class="note"><b>İpucu:</b> Sonuç hoşuna gitmezse başka bir model dene. Toplu işlem (batch) ve "double upscayl" seçenekleri de var, ama ikincisi yapay ayrıntıyı artırabilir.</div>
+
+<h2>4 · Sorun giderme</h2>
+<details><summary>"Failed" ya da hata alıyorum, ekran kartım çalışmıyor</summary><p>Ekran kartının Vulkan'ı desteklediğinden emin ol, sürücülerini güncelle ve <a href="https://github.com/upscayl/upscayl/wiki/Compatibility-List" rel="noopener">uyumluluk listesine</a> bak. Bütünleşik ekran kartlarının çoğu çalışmaz. Ayrıntılı çözümler: <a href="https://docs.upscayl.org/troubleshooting" rel="noopener">docs.upscayl.org/troubleshooting</a>.</p></details>
+<details><summary>Windows'ta yanlış ekran kartı kullanılıyor</summary><p>Ayarlar sekmesindeki günlüklerde (logs) ekran kartı numaralarını görürsün; "GPU ID" kutusuna doğru numarayı yaz. Windows'ta Upscayl'ı grafik ayarlarında "yüksek performans" olarak ayarlamak gerekebilir.</p></details>
+<details><summary>İşlem çok yavaş ya da bellek hatası veriyor</summary><p>Daha küçük bir fotoğrafla dene, diğer ağır programları kapat. Büyük çözünürlük çok bellek ister.</p></details>
+<details><summary>Sonuç yapay görünüyor, yüzler bozuldu</summary><p>Yapay zekâ ayrıntıyı tahmin eder, bu normaldir. Başka bir model dene ve orijinal fotoğrafı mutlaka sakla.</p></details>
+<details><summary>Gerçekten tamamen ücretsiz mi?</summary><p>Masaüstü sürümünde lisans ücreti ya da abonelik yoktur; maliyet kendi donanımın ve elektriğindir. Upscayl Cloud ayrı bir hizmettir ve bu rehberin kapsamı dışındadır.</p></details>
+<details><summary>Fotoğrafım internete gidiyor mu?</summary><p>Masaüstü sürümünde işlem bilgisayarında yapılır. Yine de ilk kurulumda programı resmi kaynaktan indir ve ağ davranışını merak ediyorsan kaynak kodu açık olduğu için GitHub'dan inceleyebilirsin.</p></details>
+
+<h2>Resmi kaynaklar</h2>
+<ul>
+<li><a href="https://upscayl.org" rel="noopener">Upscayl: resmi site ve indirme</a></li>
+<li><a href="https://github.com/upscayl/upscayl" rel="noopener">Upscayl: GitHub deposu ve belgeler</a></li>
+<li><a href="https://github.com/upscayl/upscayl/releases/latest" rel="noopener">Upscayl: son sürüm</a></li>
+<li><a href="https://docs.upscayl.org/" rel="noopener">Upscayl: dokümantasyon</a></li>
+</ul>
+
+ <p class="small" style="margin-top:34px">Bu sayfa bilgilendirme amaçlıdır. Adımlar, model adları ve sürümler değişebilir; her zaman resmi belgeleri esas al. Sayfada kişisel sunucu bilgisi, şifre veya API anahtarı yoktur.</p>
+</article>
+</main>
+<footer class="site-foot"><div class="wrap"><p><a href="https://www.youtube.com/@seckinduz" rel="noopener">YouTube</a> · <a href="https://beacons.ai/seckinduz" rel="noopener">beacons.ai/seckinduz</a> · <a href="./about.html">About</a> · <a href="./privacy.html">Privacy</a> · <a href="./contact.html">Contact</a></p><p class="small">© seckinduz</p></div></footer>
+<script>
+(function(){
+function fb(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
+document.querySelectorAll('pre').forEach(function(p){var b=document.createElement('button');b.type='button';b.className='cp';b.textContent='Kopyala';
+b.onclick=function(){var t=p.querySelector('code').innerText;var done=function(){b.textContent='Kopyalandı ✓';setTimeout(function(){b.textContent='Kopyala'},1600)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fb(t);done()})}else{fb(t);done()}};p.appendChild(b)});
+var bg=document.getElementById('burger'),nv=document.getElementById('mainnav');bg.onclick=function(){var o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+})();
+</script>
+</body>
+</html>

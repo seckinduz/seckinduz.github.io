@@ -57,7 +57,7 @@ summary{cursor:pointer;font-weight:600;color:#fff}
 <body>
 <header class="site" id="top"><div class="site-in">
  <a class="logo" href="./" aria-label="seckinduz"><img src="./v2/img/logo-96.png" alt="" width="34" height="34"><span>seckin<b>duz</b></span></a>
- <nav class="mainnav" id="mainnav" aria-label="Main"><a href="./#map" data-n="0">Harita</a><a href="./#articles" data-n="1">Magazine</a><a href="./#stories" data-n="2">Stories</a><a href="./#quiz-sec" data-n="3">Quiz</a><a href="./#ebook" data-n="4">E-Book</a><a href="./bulut-rehberi.html" data-n="5" aria-current="page">E · Bulut Rehberi</a></nav>
+ <nav class="mainnav" id="mainnav" aria-label="Main"><a href="./#map" data-n="0">Harita</a><a href="./#articles" data-n="1">Magazine</a><a href="./#stories" data-n="2">Stories</a><a href="./#quiz-sec" data-n="3">Quiz</a><a href="./#ebook" data-n="4">E-Book</a><a href="./bulut-rehberi.html" data-n="5" aria-current="page">E · Bulut Rehberi</a><a href="./ollama-rehberi.html">E · Ollama Rehberi</a><a href="./upscayl-rehberi.html">E · Upscayl Rehberi</a></nav>
  <div class="site-r"><div class="lsw" id="lsw" role="group" aria-label="Language"><button type="button" data-l="tr" aria-pressed="true">TR</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button><button type="button" data-l="de" aria-pressed="false">DE</button></div><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
 </div></header>
 <main>
@@ -545,7 +545,7 @@ function setLang(l,persist){
   cur=l;var d=D[l];document.documentElement.lang=l;
   document.querySelectorAll('.gl').forEach(function(e){e.hidden=e.getAttribute('data-lang')!==l});
   document.querySelectorAll('#lsw button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===l)});
-  document.querySelectorAll('#mainnav a').forEach(function(a){a.textContent=d.nav[+a.getAttribute('data-n')]});
+  document.querySelectorAll('#mainnav a[data-n]').forEach(function(a){a.textContent=d.nav[+a.getAttribute('data-n')]});
   $('#h1').textContent=d.title;$('#hp').textContent=d.hero;$('#dlt').textContent=d.dl_t;$('#dls').textContent=d.dl_s;$('#disc').textContent=d.disc;
   var b=$('#dlb');b.textContent=d.dl_b;b.setAttribute('href','./downloads/'+d.pdf);b.setAttribute('data-gate-lang',l);
   document.title=d.title+' | seckinduz';$('#mdesc').setAttribute('content',d.desc);$('#ogt').setAttribute('content',d.title);$('#ogd').setAttribute('content',d.desc);
