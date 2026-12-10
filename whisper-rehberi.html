@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ücretsiz Whisper Rehberi: Ses ve Videodan Altyazı Çıkar (Kendi Bilgisayarında) | seckinduz</title>
+<meta name="description" content="OpenAI Whisper ile ses ve videodan altyazı (SRT) çıkarma: Windows için adım adım, kopyala-yapıştır komutlu Türkçe rehber. MIT lisanslı, internet ve abonelik gerekmez; sınırlarını dürüstçe anlatıyoruz.">
+<link rel="canonical" href="https://seckinduz.com/whisper-rehberi.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ücretsiz Whisper Rehberi: Ses ve Videodan Altyazı Çıkar (Kendi Bilgisayarında)">
+<meta property="og:description" content="OpenAI Whisper ile ses ve videodan altyazı (SRT) çıkarma: Windows için adım adım, kopyala-yapıştır komutlu Türkçe rehber. MIT lisanslı, internet ve abonelik gerekmez; sınırlarını dürüstçe anlatıyoruz.">
+<meta property="og:url" content="https://seckinduz.com/whisper-rehberi.html">
+<meta property="og:image" content="https://seckinduz.com/img/logo.png">
+<meta name="theme-color" content="#05080F">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="./v2/img/logo-96.png"><link rel="apple-touch-icon" href="./v2/img/icon-192.png">
+<link rel="stylesheet" href="./v2/css/style.css?v=27">
+<style>
+.guide{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.ghero{padding:54px 20px 30px;text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(0,240,255,.12),transparent 60%)}
+.ghero h1{margin:16px auto 12px;max-width:22ch;font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.1;color:#fff;text-shadow:0 0 30px rgba(0,240,255,.25)}
+.ghero p{max-width:62ch;margin:0 auto 22px;color:var(--mut);font-size:1.05rem}
+.guide h2{margin:44px 0 12px;color:#fff;font-size:1.55rem;border-bottom:1px solid var(--line);padding-bottom:8px}
+.guide h3{margin:26px 0 8px;color:var(--cy);font-size:1.05rem}
+.guide p,.guide li{color:var(--tx)}
+.guide ol,.guide ul{padding-left:1.3rem}
+.guide li{margin:6px 0}
+.trust{border:1px solid rgba(255,158,0,.45);background:rgba(255,158,0,.06);border-radius:var(--r);padding:6px 22px 18px;margin-top:10px}
+.trust h2{border:0;margin-top:16px;color:var(--am);font-size:1.25rem}
+.note{border-left:3px solid var(--cy);padding:8px 14px;background:rgba(0,240,255,.05);border-radius:0 10px 10px 0}
+.guide table{width:100%;border-collapse:collapse;font-size:.9rem;margin:14px 0}
+.guide th,.guide td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+.guide th{background:rgba(0,240,255,.08);color:var(--cy)}
+.tblw{overflow-x:auto}
+pre{position:relative;background:#050b14;border:1px solid var(--line);border-radius:12px;padding:16px 14px;overflow-x:auto;margin:10px 0}
+pre code{font-family:var(--fm);font-size:.84rem;color:#d6f7ff;white-space:pre}
+code{font-family:var(--fm);font-size:.88em;background:rgba(0,240,255,.08);padding:1px 6px;border-radius:6px}
+pre code{background:none;padding:0}
+.cp{position:absolute;top:8px;right:8px;font:600 .72rem var(--ff);padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(0,240,255,.08);color:var(--cy);cursor:pointer}
+.cp:hover{border-color:var(--cy)}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;background:rgba(255,255,255,.02)}
+summary{cursor:pointer;font-weight:600;color:#fff}
+.dl{display:flex;gap:16px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;margin:0 0 8px;background:linear-gradient(135deg,rgba(0,240,255,.08),rgba(255,158,0,.05))}
+.dl div{flex:1;min-width:220px}.dl b{color:#fff}
+.kw{display:inline-block;font:700 1rem var(--fm);color:#1a1033;background:#FFD60A;border-radius:8px;padding:2px 10px;margin:0 2px}
+@media(max-width:720px){.mainnav{display:none}.mainnav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#05080F;padding:10px 16px;border-bottom:1px solid var(--line)}.burger{display:flex}.guide table{font-size:.8rem}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Ücretsiz Whisper Rehberi: Ses ve Videodan Altyazı Çıkar (Kendi Bilgisayarında)","inLanguage":"tr","url":"https://seckinduz.com/whisper-rehberi.html","dateModified":"2026-12-10","author":{"@type":"Person","name":"seckinduz"}}</script>
+</head>
+<body>
+<header class="site" id="top"><div class="site-in">
+ <a class="logo" href="./" aria-label="seckinduz"><img src="./v2/img/logo-96.png" alt="" width="34" height="34"><span>seckin<b>duz</b></span></a>
+ <nav class="mainnav" id="mainnav" aria-label="Main"><a href="./#map">Harita</a><a href="./#articles">Magazine</a><a href="./#stories">Stories</a><a href="./#quiz-sec">Quiz</a><a href="./#ebook">E-Book</a><a href="./bulut-rehberi.html">E · Bulut Rehberi</a><a href="./ollama-rehberi.html">E · Ollama Rehberi</a><a href="./upscayl-rehberi.html">E · Upscayl Rehberi</a><a href="./gorsel-rehberi.html">E · Görsel Rehberi</a><a href="./whisper-rehberi.html" aria-current="page">E · Whisper Rehberi</a></nav>
+ <div class="site-r"><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</div></header>
+<main>
+<section class="ghero" id="whisper">
+ <span class="pill"><i></i><span class="mono">E · LOCAL SPEECH-TO-TEXT GUIDE</span></span>
+ <h1>Ücretsiz Whisper Rehberi: Ses ve Videodan Altyazı Çıkar</h1>
+ <p>Kendi bilgisayarında, Windows için adım adım, kopyala-yapıştır komutlarla. Abonelik yok, dakika kotası yok; ama sınırları var ve onları baştan söylüyoruz. Hazırlanma: 11 Aralık 2026.</p>
+</section>
+<article class="guide" id="whisper-rehber">
+ <div class="dl"><div><b>Videodan geldiysen</b><br><span class="small">Instagram Reels yorumuna <span class="kw">ALTYAZI</span> yazınca bu sayfanın linki DM'ine gelir. YouTube ve TikTok'ta link açıklamada.</span></div></div>
+
+<div class="trust">
+<h2>Önce dürüst olalım: "ücretsiz" ne demek, sınırı ne?</h2>
+<p><b>Whisper</b>, OpenAI'ın konuşmayı yazıya çeviren genel amaçlı bir modelidir. Resmî GitHub sayfasına göre kod ve model ağırlıkları <b>MIT lisansıyla</b> yayımlanmıştır. Model senin bilgisayarında çalışır; ses dosyan başka bir sunucuya gitmez ve dakika başına ücret yoktur.</p>
+<div class="tblw"><table>
+<thead><tr><th>Konu</th><th>Gerçek durum</th></tr></thead>
+<tbody>
+<tr><td><b>Lisans</b></td><td>MIT (openai/whisper ve SYSTRAN/faster-whisper depoları, 10 Aralık 2026'da GitHub'dan okundu). Ticari kullanıma izin veren bir lisanstır; yine de kendi işin için lisans metnini oku.</td></tr>
+<tr><td><b>Donanım</b></td><td>Resmî tabloya göre yaklaşık VRAM: tiny/base ~1 GB, small ~2 GB, medium ~5 GB, turbo ~6 GB, large ~10 GB. Ekran kartın zayıfsa küçük modelle başla.</td></tr>
+<tr><td><b>Ekran kartı yoksa</b></td><td>Resmî sayfa işlemci süresi vermiyor. İşlemcide de çalışması beklenir ama GPU'ya göre çok daha yavaş olabilir. Kaç kat yavaş olduğu DOĞRULANMADI; küçük bir dosyayla kendin dene.</td></tr>
+<tr><td><b>Doğruluk</b></td><td>Her dilde aynı değil. Resmî sayfa, performansın dile göre çok değiştiğini söylüyor. Gürültülü kayıt, ağır aksan ve özel isimlerde hata çıkar; altyazıyı yayınlamadan önce oku ve düzelt.</td></tr>
+<tr><td><b>Turbo ve çeviri</b></td><td><code>turbo</code> modeli çeviri için eğitilmedi. Başka dilden İngilizceye çeviri istiyorsan <code>medium</code> veya <code>large</code> kullan.</td></tr>
+<tr><td><b>İnternet</b></td><td>Model ilk kullanımda indirilir. Sonrasında yazıya çevirme için internet gerekmez.</td></tr>
+<tr><td><b>Kurulum</b></td><td>Resmî sayfa kodun Python 3.8-3.11 ve güncel PyTorch ile uyumlu olmasını beklediğini yazar. Ayrıca <b>ffmpeg</b> gerekir. Çok yeni bir Python sürümünde kurulum hata verirse 3.11 kullan.</td></tr>
+</tbody></table></div>
+<p class="note"><b>Not:</b> Sürümler, komutlar ve gereksinimler değişebilir. Takıldığında resmî sayfaya bak: <a href="https://github.com/openai/whisper" rel="noopener">github.com/openai/whisper</a>.</p>
+</div>
+
+<h2>1 · Hangi modeli seçmeliyim?</h2>
+<p>Resmî README'deki tablonun özeti (çok dilli modeller; <code>.en</code> modelleri yalnızca İngilizce içindir):</p>
+<div class="tblw"><table>
+<thead><tr><th>Model</th><th>Parametre</th><th>Gereken VRAM (yaklaşık)</th><th>Hız (large = 1x)</th></tr></thead>
+<tbody>
+<tr><td><code>tiny</code></td><td>39 M</td><td>~1 GB</td><td>~10x</td></tr>
+<tr><td><code>base</code></td><td>74 M</td><td>~1 GB</td><td>~7x</td></tr>
+<tr><td><code>small</code></td><td>244 M</td><td>~2 GB</td><td>~4x</td></tr>
+<tr><td><code>medium</code></td><td>769 M</td><td>~5 GB</td><td>~2x</td></tr>
+<tr><td><code>large</code></td><td>1550 M</td><td>~10 GB</td><td>1x</td></tr>
+<tr><td><code>turbo</code></td><td>809 M</td><td>~6 GB</td><td>~8x</td></tr>
+</tbody></table></div>
+<p class="small">Türkçe için en küçük modeller (tiny, base) çoğu zaman yetersiz kalabilir; <code>small</code> ya da <code>medium</code> ile başlamak mantıklıdır. Bu bir öneridir, resmî tabloda Türkçe'ye özel rakam yoktur.</p>
+
+<h2>2 · Kurulum (Windows)</h2>
+<p>Önce Python'un kurulu olduğunu kontrol et:</p>
+<pre><code>python --version</code></pre>
+<p>Whisper'ı kur (resmî komut):</p>
+<pre><code>pip install -U openai-whisper</code></pre>
+<p>Whisper ses dosyasını okumak için <b>ffmpeg</b> ister. Resmî sayfa Windows için Chocolatey veya Scoop'u gösterir; ikisinden biri kuruluysa:</p>
+<pre><code>choco install ffmpeg</code></pre>
+<pre><code>scoop install ffmpeg</code></pre>
+<p class="note"><b>Not:</b> Kurulum sırasında tiktoken ile ilgili hata alırsan resmî sayfa Rust kurmayı ve <code>pip install setuptools-rust</code> komutunu öneriyor.</p>
+
+<h2>3 · İlk altyazını çıkar</h2>
+<p>Videonu ya da ses dosyanı bir klasöre koy, o klasörde PowerShell aç ve çalıştır:</p>
+<pre><code>whisper video.mp4 --model small --language Turkish --output_format srt</code></pre>
+<ol>
+<li>İlk çalıştırmada model otomatik indirilir; biraz sürer.</li>
+<li>İşlem bitince aynı klasörde <code>video.srt</code> dosyası oluşur. YouTube, Instagram ve TikTok'a altyazı olarak yükleyebilirsin.</li>
+<li>Dosyayı bir metin editörüyle aç, özel isimleri ve yanlış duyulan kelimeleri düzelt.</li>
+</ol>
+<p>Dili kendisi bulsun istersen <code>--language</code> kısmını çıkar. Düz metin için <code>--output_format txt</code>, tüm biçimler için <code>--output_format all</code> kullanabilirsin.</p>
+<h3>Python içinden kullanım (resmî örnek)</h3>
+<pre><code>import whisper
+
+model = whisper.load_model("turbo")
+result = model.transcribe("video.mp4")
+print(result["text"])</code></pre>
+
+<h2>4 · Daha hızlı alternatif: faster-whisper</h2>
+<p><b>faster-whisper</b> (SYSTRAN, MIT), Whisper'ı CTranslate2 ile yeniden uygular. Kendi sayfası aynı doğrulukta 4 kata kadar daha hızlı olduğunu ve daha az bellek kullandığını söylüyor. ffmpeg kurmak gerekmez (ses PyAV ile çözülür). Kurulum:</p>
+<pre><code>pip install faster-whisper</code></pre>
+<p>Resmî sayfadaki bir ölçüm (13 dakikalık ses, large-v2, RTX 3070 Ti 8 GB): orijinal Whisper fp16 2 dk 23 sn ve 4708 MB; faster-whisper fp16 1 dk 03 sn ve 4525 MB; faster-whisper int8 59 sn ve 2926 MB. Bu rakamlar o testin koşullarına aittir, seninkinde farklı çıkar.</p>
+<p class="note"><b>GPU notu:</b> faster-whisper'ı ekran kartında çalıştırmak için resmî sayfa NVIDIA cuBLAS (CUDA 12) ve cuDNN 9 kurulmasını ister. Bu adım yeni başlayanlar için zahmetli olabilir; takılırsan önce yukarıdaki klasik Whisper yoluyla başla.</p>
+
+<h2>5 · Sorun giderme</h2>
+<details><summary>"whisper" komutu tanınmıyor</summary><p>Python'un Scripts klasörü PATH'te olmayabilir. Yeni bir PowerShell penceresi aç; olmazsa <code>python -m whisper video.mp4 --model small</code> dene.</p></details>
+<details><summary>"FileNotFoundError" ya da ffmpeg hatası</summary><p>ffmpeg kurulu değil ya da PATH'te yok. <code>ffmpeg -version</code> yaz; sürüm görmüyorsan yukarıdaki ffmpeg adımını yap ve PowerShell'i yeniden aç.</p></details>
+<details><summary>"CUDA out of memory" alıyorum</summary><p>Model ekran kartı belleğine sığmıyor. Daha küçük bir model seç (ör. <code>large</code> yerine <code>medium</code> veya <code>small</code>).</p></details>
+<details><summary>Çok yavaş çalışıyor</summary><p>Ekran kartı yoksa işlemci kullanılır ve süre uzar. Daha küçük model ya da faster-whisper dene.</p></details>
+<details><summary>Altyazıda saçma ya da tekrarlayan cümleler var</summary><p>Konuşmasız bölümlerde, gürültüde ya da müzikte modeller bazen olmayan cümleler üretebilir. Çıktıyı mutlaka izleyerek kontrol et; gerekirse daha büyük model dene.</p></details>
+<details><summary>Gerçekten tamamen ücretsiz mi?</summary><p>Yazılım ve model için ücret yok; maliyet kendi donanımın ve elektriğindir.</p></details>
+
+<h2>Resmî kaynaklar</h2>
+<ul>
+<li><a href="https://github.com/openai/whisper" rel="noopener">openai/whisper: Resmî GitHub sayfası ve belgeler</a></li>
+<li><a href="https://github.com/SYSTRAN/faster-whisper" rel="noopener">SYSTRAN/faster-whisper: Hızlı alternatif</a></li>
+<li><a href="https://arxiv.org/abs/2212.04356" rel="noopener">Whisper makalesi (dil bazlı doğruluk ölçümleri)</a></li>
+</ul>
+
+ <p class="small" style="margin-top:34px">Bu sayfa bilgilendirme amaçlıdır. Sürümler, komutlar ve gereksinimler değişebilir; her zaman resmî belgeleri esas al. Sayfada kişisel sunucu bilgisi, şifre veya API anahtarı yoktur.</p>
+</article>
+</main>
+<footer class="site-foot"><div class="wrap"><p><a href="https://www.youtube.com/@seckinduz" rel="noopener">YouTube</a> · <a href="https://beacons.ai/seckinduz" rel="noopener">beacons.ai/seckinduz</a> · <a href="./about.html">About</a> · <a href="./privacy.html">Privacy</a> · <a href="./contact.html">Contact</a></p><p class="small">© seckinduz</p></div></footer>
+<script>
+(function(){
+function fb(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
+document.querySelectorAll('pre').forEach(function(p){var b=document.createElement('button');b.type='button';b.className='cp';b.textContent='Kopyala';
+b.onclick=function(){var t=p.querySelector('code').innerText;var done=function(){b.textContent='Kopyalandı ✓';setTimeout(function(){b.textContent='Kopyala'},1600)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fb(t);done()})}else{fb(t);done()}};p.appendChild(b)});
+var bg=document.getElementById('burger'),nv=document.getElementById('mainnav');bg.onclick=function(){var o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+})();
+</script>
+</body>
+</html>
